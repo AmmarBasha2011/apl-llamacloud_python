@@ -1,0 +1,20 @@
+{
+  "name": "llamacloud_python",
+  "package": "llamacloud-python",
+  "version": "1.0.0",
+  "title": "مكتبة llamacloud_python — مكتبة llamacloud للغة APL للغة APL",
+  "description": "مكتبة llamacloud للغة APL. كلمات عربية للغة APL تلف حزمة llamacloud.",
+  "entry": "llamacloud_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "llamacloud-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "llamacloud_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-llamacloud_python"
+}
