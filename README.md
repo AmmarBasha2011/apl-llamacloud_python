@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة llamacloud_python للغة APL
 
 مكتبة llamacloud للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `llamacloud`.
